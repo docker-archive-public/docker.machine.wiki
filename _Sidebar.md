@@ -1,6 +1,8 @@
 #### Resources
 * [Machine Roadmap](https://github.com/docker/machine/blob/master/ROADMAP.md)
 * [Project Pages](https://github.com/docker/machine/wiki)
+  * [Machine 0.8.0](https://github.com/docker/machine/wiki/0.8.0-Milestone-Project-Page)
+  * [Machine 0.7.0](https://github.com/docker/machine/wiki/0.7.0-Milestone-Project-Page)
   * [Machine 0.6.0](https://github.com/docker/machine/wiki/0.6.0-Milestone-Project-Page)
   * [Machine 0.5.0](https://github.com/docker/machine/wiki/0.5.0-Milestone-Project-Page)
   * [Machine 0.4.0](https://github.com/docker/machine/wiki/0.4.0-Milestone-Project-Page)
